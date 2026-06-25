@@ -1,0 +1,4 @@
+__ pycache__/
+.pytest_cache/
+data.json
+LogEntry.json
